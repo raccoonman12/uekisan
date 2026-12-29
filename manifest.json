@@ -1,0 +1,26 @@
+{
+  "name": "1本違えば即赤字！ 公共植樹発注書",
+  "short_name": "公共植樹発注書",
+  "description": "中学受験レベルの植木算を公共植樹の発注書形式で攻略する算数ゲーム",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#14261f",
+  "theme_color": "#1e3a2f",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
